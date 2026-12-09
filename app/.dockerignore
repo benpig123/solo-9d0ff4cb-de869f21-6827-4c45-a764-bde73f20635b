@@ -2,3 +2,14 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
+
+# C++ build artefacts (the image rebuilds everything from source)
+cpp/*.o
+cpp/*.a
+cpp/*.so
+cpp/water-hammer-server
+cpp/water-hammer-cli
+cpp/test_core
+cpp/link_check
+cpp/e2e_server.log
+*.log
